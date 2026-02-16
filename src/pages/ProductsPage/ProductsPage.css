@@ -1,0 +1,12 @@
+.products-page {
+    padding: 20px;
+  }
+.input{
+    padding: 10px;
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+  
